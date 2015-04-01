@@ -1,4 +1,5 @@
 Liquid is a template engine which was crafted for very specific requirements
+http://liquidmarkup.org/
 
 * It has to have simple markup and beautiful results. Template engines which
   don't produce good looking results are no fun to use.
@@ -9,6 +10,15 @@ Liquid is a template engine which was crafted for very specific requirements
   that the expensive parsing and compiling can be done once;  later on, you can
   just render it by passing in a hash with local variables and objects.
 * It needs to be able to style emails as well as HTML.
+
+## Liquid Resources: Stuff to read
+
+* https://github.com/Shopify/liquid
+* https://github.com/Shopify/liquid/wiki
+* https://github.com/Shopify/liquid/wiki/Liquid-for-Designers
+* http://docs.mixture.io/templates
+* http://jekyllrb.com/docs/templates/
+* http://dotliquidmarkup.org/
 
 ## Stuff to read, watch, etc.
 
@@ -36,12 +46,12 @@ Liquid is a template engine which was crafted for very specific requirements
 * [ScreenSteps Live](http://bluemangolearning.com/screenstepslive)
 * [PokerAffiliateSolutions](http://www.pokeraffiliatesolutions.com/)
 * [Desk.com](http://www.desk.com)
-* [Ronin](http://www.roninapp.com)
+* [fixithere](http://www.fixithere.net/sky-customer-service/)
 * [AboutOne](http://www.aboutone.com)
 * [RightScale](http://support.rightscale.com/15-References/Liquid_Markup_with_RightScale_Widgets)
 * [Menumill](http://www.menumill.com)
 * [Moxie Software](http://www.moxiesoft.com/)
-* [Rusic](http://rusic.com/)
+* [unitedfilter](http://unitedfilter.com/)
 * [Development Seed](http://developmentseed.org/blog/2011/09/09/jekyll-github-pages/)
 * [peerTransfer](http://peertransfer.com)
 * [NationBuilder](http://nationbuilder.com/)
@@ -49,7 +59,7 @@ Liquid is a template engine which was crafted for very specific requirements
 * [Device Magic](http://www.devicemagic.com)
 * [Spiceworks](http://www.spiceworks.com)
 * [PufferPages (CMS)](https://github.com/puffer/puffer_pages/)
-* [Displet](http://displet.com)
+* [Shopify](http://www.mommyliciousmaternity.com/collections/plus-size-maternity-dresses)
 * [Paspartout](http://paspartout.com)
 * [TrackGrid](http://www.trackgrid.com)
 * [Jekyll](http://jekyllrb.com/)
